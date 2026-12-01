@@ -46,7 +46,7 @@ export const acaoDoFormulario = formularioAtivo
  */
 export const LINKS = {
   workshop: '', // PENDENTE: URL da página do workshop
-  instagram: 'https://instagram.com/emproducao.ia',
+  instagram: 'https://instagram.com/emproducao.ai',
   youtube: '', // PENDENTE: URL do canal
   github: 'https://github.com/em-producao',
 } as const;
